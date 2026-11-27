@@ -1,0 +1,18 @@
+ .gitignore                        |   7 [32m+[m
+ README.md                         | 179 [32m+++++++[m
+ data/student-mat.csv              | 396 [32m++++++++++++++++[m
+ data_exploration.py               | 220 [32m+++++++++[m
+ models/random_forest_model.pkl    | Bin [31m0[m -> [32m423617[m bytes
+ reports/algorithm_results.csv     |   4 [32m+[m
+ reports/cross_val_results.csv     |   6 [32m+[m
+ reports/decision_tree_results.csv |   6 [32m+[m
+ reports/mae_comparison.png        | Bin [31m0[m -> [32m61737[m bytes
+ reports/model_comparison.csv      |   3 [32m+[m
+ reports/r2_comparison.png         | Bin [31m0[m -> [32m65400[m bytes
+ reports/random_forest_results.csv |   6 [32m+[m
+ reports/rmse_comparison.png       | Bin [31m0[m -> [32m45400[m bytes
+ requirements.txt                  |   5 [32m+[m
+ src/ml_system/__init__.py         |   0
+ src/ml_system/predictor.py        | 149 [32m++++++[m
+ tests/test_predictor.py           | 947 [32m++++++++++++++++++++++++++++++++++++++[m
+ 17 files changed, 1928 insertions(+)
